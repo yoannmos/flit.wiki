@@ -1,4 +1,4 @@
-# TODO
+# ✅ TODO
 - [X] Take a quick look
 - [X] Post an Issue
 - [X] Quick and Dirty implementation
