@@ -3,6 +3,7 @@
 - [X] Take a quick look
 - [X] Post an Issue
 - [X] Quick and Dirty implementation
+- [ ] Push branch
 - [ ] Check feedback on pypa issue
 - [ ] Real test
 - [ ] Implement pytest
